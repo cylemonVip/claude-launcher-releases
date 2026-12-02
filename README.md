@@ -2,9 +2,9 @@
 
 为 macOS 上的官方 Claude 桌面版提供独立代理连接、网络环境检测与断网保护。
 
-**[下载最新版本](https://github.com/cylemonVip/claude-launcher-releases/releases/latest)** · 当前公开版本 **3.2.6** · Apple Silicon Mac／macOS 14+
+**[下载最新版本](https://github.com/cylemonVip/claude-launcher-releases/releases/latest)** · Apple Silicon Mac／macOS 14+
 
-3.2.6 修复 Claude 打开后偶发无法联网的问题，并增加本机累计上传、下载流量。重启或覆盖升级后可继续累计，点击「Claude 流量」卡片右上角的「清零」并确认即可重新统计。[3.2.6 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.2.6)
+从 3.2.9 起，点击「授权只读访问」后，系统会选中桌面 Code 当前内置的 `claude.app`，确认授权即可。[3.2.9 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.2.9)
 
 干净 Mac 首次安装、完整系统故障矩阵和公网邮件登录的完整流程尚未完成实机验收。初版功能及验证范围见 [3.0.0 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.0.0)。
 
@@ -22,13 +22,13 @@
 
 启动器中的“检查更新”会查询此仓库的最新正式版本，并提供 GitHub 下载入口。当前采用手动下载安装；替换应用前先保存工作并安全退出 Claude，再退出启动器。账号、订阅等本机数据沿用已有存储。
 
-已启用 Guard 2.2.7 的用户可直接替换启动器。如果仍使用旧版 Guard，请保持 Claude 完全退出，进入「设置 → 安装与修复」，在「启用网络保护」下点击「启用保护」。按 macOS 提示授权或重启，确认保护已生效后，再连接代理并点击「检测并打开 Claude」。
+已完成 3.2.8 网络配置的用户可直接替换启动器。如果「设置 → 安装与修复」提示保护组件或配置需要更新，请保持 Claude 完全退出，按引导操作。确认保护已就绪后，再连接代理并点击「检测并打开 Claude」。
 
 也可以直接访问 [Releases](https://github.com/cylemonVip/claude-launcher-releases/releases) 查看版本说明。下载发行附件中的安装包；GitHub 自动生成的 `Source code` 文件只包含本仓库文档，不能安装。详细步骤见 [升级说明](UPGRADING.md)。
 
 ## 保护范围
 
-本产品不修改或重签官方 Claude.app。网络保护针对当前用户的官方 Claude 及已支持的 Helper；其他应用、外部浏览器、Claude Code、MCP 和外部工具不自动纳入。断开或关闭启动器后，Claude 网络会被阻断；网络检测结果不等同于 Claude 账号安全保证。
+网络保护针对当前用户的官方 Claude 桌面版，覆盖 Chat、受支持的 Helper 及完成只读授权的本地 Code 会话。终端版 Claude Code、其他应用和外部工具沿用各自的网络配置。断开代理或关闭启动器后，Guard 会阻断受保护的 Claude 连接。
 
 ## 完全卸载与恢复 Claude 联网
 
