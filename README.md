@@ -4,7 +4,7 @@
 
 **[下载最新版本](https://github.com/cylemonVip/claude-launcher-releases/releases/latest)** · Apple Silicon Mac／macOS 14+
 
-3.2.10 修复了部分 macOS 环境中 Claude 冷启动后因 DNS 误判而断网的问题。[3.2.10 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.2.10)
+3.2.11 修复了 Claude 实际无法联网时启动器仍显示「已就绪」的问题。收到 Claude 经代理返回的 HTTPS 数据后才显示「已就绪」。[3.2.11 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.2.11)
 
 干净 Mac 首次安装、完整系统故障矩阵和公网邮件登录的完整流程尚未完成实机验收。初版功能及验证范围见 [3.0.0 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.0.0)。
 
@@ -22,7 +22,7 @@
 
 启动器中的“检查更新”会查询此仓库的最新正式版本，并提供 GitHub 下载入口。当前采用手动下载安装；替换应用前先保存工作并安全退出 Claude，再退出启动器。账号、订阅等本机数据沿用已有存储。
 
-替换为 3.2.10 后，请保持 Claude 完全退出，在「设置 → 安装与修复」按提示启用 Guard 2.2.15。已有匹配的 Claude 专用网络配置可继续使用。如果引导提示配置需要更新，请按提示安装或替换。确认保护已就绪后，再连接代理并点击「检测并打开 Claude」。
+替换为 3.2.11 后，请保持 Claude 完全退出，在「设置 → 安装与修复」按提示启用 Guard 2.2.16。已有匹配的 Claude 专用网络配置可继续使用。如果引导提示配置需要更新，请按提示安装或替换。确认保护已就绪后，再连接代理并点击「检测并打开 Claude」。
 
 也可以直接访问 [Releases](https://github.com/cylemonVip/claude-launcher-releases/releases) 查看版本说明。下载发行附件中的安装包；GitHub 自动生成的 `Source code` 文件只包含本仓库文档，不能安装。详细步骤见 [升级说明](UPGRADING.md)。
 
