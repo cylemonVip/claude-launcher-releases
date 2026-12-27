@@ -4,7 +4,7 @@
 
 **[下载最新版本](https://github.com/cylemonVip/claude-launcher-releases/releases/latest)** · Apple Silicon Mac／macOS 14+
 
-3.2.13 新增 Claude 升级后联网异常的重启提示，覆盖主程序和桌面 Code 的系统网络登记检查。[3.2.13 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.2.13)
+3.2.14 修复了网络检测完成后启动器界面卡顿，导致 Chat 和桌面 Code 同时断网的问题。[3.2.14 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.2.14)
 
 干净 Mac 首次安装、完整系统故障矩阵和公网邮件登录的完整流程尚未完成实机验收。初版功能及验证范围见 [3.0.0 发行说明](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.0.0)。
 
@@ -22,7 +22,7 @@
 
 启动器中的“检查更新”会查询此仓库的最新正式版本，并提供 GitHub 下载入口。当前采用手动下载安装；替换应用前先保存工作并安全退出 Claude，再退出启动器。账号、订阅等本机数据沿用已有存储。
 
-替换为 3.2.13 后，在「设置 → 安装与修复」确认 Guard 2.2.17、Claude 专用描述文件和桌面 Code 的只读授权。确认「安装已就绪」后连接代理并检测。如果 Claude 自动升级后无法联网，并出现「建议重启 Mac」提示，请保存工作并重启 Mac，再打开启动器重新检测。[查看完整升级步骤](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.2.13)
+3.2.14 沿用 Guard 2.2.17。替换应用后，在「设置 → 安装与修复」确认「安装已就绪」，再连接代理并点击「检测并打开 Claude」。如果 Claude 自动升级后无法联网，并出现「建议重启 Mac」提示，请保存工作并重启 Mac，再打开启动器重新检测。[查看完整升级步骤](https://github.com/cylemonVip/claude-launcher-releases/releases/tag/v3.2.14)
 
 也可以直接访问 [Releases](https://github.com/cylemonVip/claude-launcher-releases/releases) 查看版本说明。下载发行附件中的安装包；GitHub 自动生成的 `Source code` 文件只包含本仓库文档，不能安装。详细步骤见 [升级说明](UPGRADING.md)。
 
